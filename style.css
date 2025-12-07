@@ -1,0 +1,53 @@
+@font-face {
+    font-family: hanuman;
+    src: url(/Bleeding_Cowboys.ttf);
+}
+
+@font-face {
+    font-family: watch;
+    src: url(./Amperzand.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    padding: 150px;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    background-image: url(./Warriors\ Wallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+}
+h1{
+    font-size: 100px;
+    font-style: italic;
+    font-weight: 900;
+    font-family: hanuman;
+    padding-bottom: 10px;
+    color: #F73E00;
+}
+
+button{
+    background: linear-gradient(to right bottom, #79000D, #DD3D09);
+    font-family: watch;
+    font-size: 30px;
+    border: 1px solid #F73E00;
+    color: #16040C;
+    padding: 5px 10px;
+}
+
+video {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
